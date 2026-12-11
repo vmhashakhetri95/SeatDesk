@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeatDesk - Bus Booking</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>SeatDesk</h2>
+            <p>Intercity Bus Booking</p>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Passenger Login</h2>
+
+            <form id="login-form">
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit">Login</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Search Bus Trips</h2>
+
+            <form id="search-form">
+                <input
+                    type="text"
+                    id="origin"
+                    placeholder="From city"
+                >
+
+                <input
+                    type="text"
+                    id="destination"
+                    placeholder="To city"
+                >
+
+                <input
+                    type="text"
+                    id="max-fare"
+                    placeholder="Maximum fare"
+                >
+
+                <button type="submit">Search Trips</button>
+            </form>
+        </section>
+
+        <p id="message"></p>
+
+        <section>
+            <h2>Available Trips</h2>
+            <div id="trip-list"></div>
+        </section>
+
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>

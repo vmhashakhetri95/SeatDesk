@@ -1,0 +1,141 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Header and navigation */
+header {
+    background-color: #173b63;
+    color: white;
+    padding: 20px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Main content */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-bottom: 18px;
+    color: #173b63;
+}
+
+/* Forms */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 180px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #1769aa;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #104b7a;
+}
+
+/* Message */
+#message {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* Trip cards */
+#trip-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.trip-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.trip-card h3 {
+    color: #173b63;
+    margin-bottom: 12px;
+}
+
+.trip-card p {
+    margin-bottom: 8px;
+}
+
+.book-btn {
+    margin-top: 10px;
+    width: 100%;
+}
+
+.empty {
+    color: #777;
+    padding: 15px;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    header {
+        padding: 18px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    main {
+        margin-top: 18px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    input,
+    form button {
+        width: 100%;
+    }
+}
